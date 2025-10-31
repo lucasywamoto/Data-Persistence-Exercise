@@ -79,6 +79,7 @@ public class MainManager : MonoBehaviour
         if (m_Points > DataManager.Instance.highScore)
         {
             DataManager.Instance.highScore = m_Points;
+            BestScoreText.text = $"Best Score : {DataManager.Instance.currentPlayerName} : {DataManager.Instance.highScore}";
             DataManager.Instance.SaveHighScore();
         }
     }
